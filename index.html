@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>OMG Beauty News</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: Arial;
+        }
+
+        body {
+            background-color: #fff5f5;
+        }
+
+        #wrapper {
+            width: 1000px;
+            margin: auto;
+        }
+
+        /* HEADER */
+        #header {
+            background-color: #b30000;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        #menu li {
+            display: inline;
+            margin: 0 10px;
+        }
+
+        #menu a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* SLIDER */
+        #slider img {
+            width: 100%;
+            height: 300px;
+        }
+
+        /* CONTENT */
+        #content {
+            display: flex;
+        }
+
+        #berita {
+            width: 70%;
+        }
+
+        .artikel {
+            background: white;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .artikel h2 {
+            color: #cc0000;
+        }
+
+        .artikel img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* SIDEBAR */
+        #sidebar {
+            width: 30%;
+            padding: 20px;
+        }
+
+        #sidebar h3 {
+            color: #cc0000;
+        }
+
+        /* FOOTER */
+        #footer {
+            background-color: #b30000;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="wrapper">
+
+    <!-- HEADER -->
+    <div id="header">
+        <h1>OMG BEAUTY NEWS</h1>
+        <ul id="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Trending</a></li>
+            <li><a href="#">Review</a></li>
+        </ul>
+    </div>
+
+    <!-- SLIDER -->
+    <div id="slider">
+        <img id="slide" src="https://via.placeholder.com/1000x300?text=OMG+Beauty+News">
+    </div>
+
+    <!-- CONTENT -->
+    <div id="content">
+
+        <!-- BERITA -->
+        <div id="berita">
+
+            <div class="artikel">
+                <img src="maskara.jpg">
+                <h2>OMG Maskara Jadi Tren 2026</h2>
+                <p><b>16 April 2026</b></p>
+                <p>Produk OMG Maskara menjadi viral karena hasilnya yang membuat bulu mata lebih lentik dan tahan lama sepanjang hari.</p>
+            </div>
+
+            <div class="artikel">
+                <img src="cushion.jpg">
+                <h2>Cushion OMG Banyak Dipakai Remaja</h2>
+                <p><b>16 April 2026</b></p>
+                <p>Cushion dari OMG dikenal memberikan hasil glowing natural dan cocok untuk kulit remaja.</p>
+            </div>
+
+            <div class="artikel">
+                <img src="lip cream.jpg">
+                <h2>Lip Cream OMG Tahan Lama</h2>
+                <p><b>16 April 2026</b></p>
+                <p>Lip cream OMG menjadi favorit karena warnanya pigmented dan tidak mudah luntur.</p>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR -->
+        <div id="sidebar">
+            <h3>Berita Populer</h3>
+            <ul>
+                <li>Maskara Viral</li>
+                <li>Cushion Trending</li>
+                <li>Lip Cream Best Seller</li>
+            </ul>
+
+            <h3>Tentang OMG</h3>
+            <p>OMG adalah brand kecantikan yang populer di kalangan remaja dengan harga terjangkau.</p>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div id="footer">
+        <p>OMG by maya</p>
+    </div>
+
+</div>
+
+<!-- SLIDER SCRIPT -->
+<script>
+    let gambar = [
+        "maskara.jpg",
+        "cushion.jpg",
+        "lip cream.jpg"
+    ];
+
+    let i = 0;
+    setInterval(() => {
+        i++;
+        if (i >= gambar.length) i = 0;
+        document.getElementById("slide").src = gambar[i];
+    }, 2000);
+</script>
+
+</body>
+</html>
